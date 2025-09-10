@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 101b51389c3e2c34f98f2c5fde217cb3, type: 3}
+  m_Name: AlbertGhostMemoryCompositeSettings
+  m_EditorClassIdentifier: 
+  m_EdgeValue: 0.15
+  m_ChromaticAberration: 0.001
+  m_ChromaticAberrationSpeed: 1
+  m_Brightness: 1.2
+  m_Contrast: 1
+  m_Alpha: 0.726

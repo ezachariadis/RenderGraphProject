@@ -1,0 +1,11 @@
+fileFormatVersion: 2
+guid: 1eacac7eaecf027438e8188ca4370312
+timeCreated: 1525168321
+licenseType: Pro
+ShaderImporter:
+  defaultTextures:
+  - _MainTex: {instanceID: 0}
+  - _EdgeTex: {fileID: 2800000, guid: 9eea88d77adc16e4abcf5e1d0c5a5dea, type: 3}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

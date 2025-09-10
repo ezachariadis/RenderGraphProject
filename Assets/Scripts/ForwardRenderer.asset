@@ -1,0 +1,370 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8496433639894028699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8114b26188dce7043a962383e5b26228, type: 3}
+  m_Name: OutlineScriptableRenderFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_IsEnabled: 1
+  m_SolidUnlitMaterial: {fileID: 2100000, guid: b7df10f98bf57cb43a96870442b5ed13,
+    type: 2}
+  m_BlurMaterial: {fileID: 2100000, guid: 2e3b4c5f90b91c94790ac324279af1ee, type: 2}
+  m_RenderPassEvent: 300
+  m_BlurPasses: 3
+  m_BlurRadius: 0.5
+  m_BlurTextureSize: 3
+  m_OutlinesOccludersMat: {fileID: 2100000, guid: 79176156d5c314b43acbee3df46cfeb1,
+    type: 2}
+  m_OccludersMask:
+    serializedVersion: 2
+    m_Bits: 128
+--- !u!114 &-7887155172672377856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96781a865a3cc54488e7e18c2b1d66bb, type: 3}
+  m_Name: ComposeOutlineScriptableRenderFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 1
+  m_SourceNamedTemporaryName: _TempTexture0
+  m_DestinationTextureSourceType: 1
+  m_DestinationNamedTemporaryName: _TempTexture1
+  m_TempCopyNamedTemporaryName: 
+  m_WhenToInsert: 500
+  m_IsEnabled: 1
+  m_CompositeMaterial: {fileID: 2100000, guid: 495a07472af496441a0c4612a21198c0, type: 2}
+--- !u!114 &-6874233108361738076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7179ce5e0366e4e08817f6996541064d, type: 3}
+  m_Name: DCBlobShadow
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_stencilMask: 255
+  m_replaceProjectorMaterialForDebug: {fileID: 0}
+--- !u!114 &-6566539412084403207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd24c7c60313ff546ba5e93072933a44, type: 3}
+  m_Name: GhostCompositePass
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 0
+  m_SourceNamedTemporaryName: 
+  m_DestinationTextureSourceType: 1
+  m_DestinationNamedTemporaryName: _TempTexture0
+  m_TempCopyNamedTemporaryName: _TempTexture0
+  m_WhenToInsert: 500
+  m_IsEnabled: 1
+  m_FallbackSettings: {fileID: 0}
+  m_TimeBeforeSettingsFailureLog: 10
+--- !u!114 &-6091938458643705798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 228dbbe7019bb2a43876f9aaa63b1650, type: 3}
+  m_Name: Outline
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_IsEnabled: 1
+  m_SolidUnlitMaterial: {fileID: 2100000, guid: b7df10f98bf57cb43a96870442b5ed13,
+    type: 2}
+  m_BlurMaterial: {fileID: 2100000, guid: 5f8d3bf82cb0d93409df04ed1ef65b47, type: 2}
+  m_RenderPassEvent: 500
+  m_BlurPasses: 3
+  m_BlurRadius: 0.5
+  m_BlurTextureSize: 3
+  m_OutlinesOccludersMat: {fileID: 2100000, guid: 79176156d5c314b43acbee3df46cfeb1,
+    type: 2}
+  m_OccludersMask:
+    serializedVersion: 2
+    m_Bits: 67108864
+--- !u!114 &-5351262336457119090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6ff8b75980439440b930f9f955cac1b, type: 3}
+  m_Name: GhostPass
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_IsEnabled: 1
+  m_FallbackSettings: {fileID: 11400000, guid: 979479252af1bdb48b7e7929258a6da6, type: 2}
+  m_FallbackCompositeSettings: {fileID: 11400000, guid: f90d567246daf5c44a47fbe69b9dc04c,
+    type: 2}
+  m_GhostMaterial: {fileID: 2100000, guid: a91719083cb19fe468a6e10772f5e265, type: 2}
+  m_BlurMaterial: {fileID: 2100000, guid: 2e3b4c5f90b91c94790ac324279af1ee, type: 2}
+--- !u!114 &-4403570808938179907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cfbbb311db9e36408a12b505ac48f16, type: 3}
+  m_Name: ScreenFadeFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 1
+  m_SourceNamedTemporaryName: _TempTexture1
+  m_DestinationTextureSourceType: 0
+  m_DestinationNamedTemporaryName: 
+  m_TempCopyNamedTemporaryName: 
+  m_WhenToInsert: 500
+  m_TargetFadeColour: {fileID: 0}
+  m_IsEnabled: 1
+--- !u!114 &-3311671909843095789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 679d4e26cd02b4f479166336e16cf2b4, type: 3}
+  m_Name: Compose Outline Scriptable Render Feature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 1
+  m_SourceNamedTemporaryName: _TempTexture0
+  m_DestinationTextureSourceType: 1
+  m_DestinationNamedTemporaryName: _TempTexture1
+  m_TempCopyNamedTemporaryName: 
+  m_WhenToInsert: 500
+  m_IsEnabled: 1
+  m_CompositeMaterial: {fileID: 2100000, guid: 495a07472af496441a0c4612a21198c0, type: 2}
+--- !u!114 &-1703703308543506122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cfbbb311db9e36408a12b505ac48f16, type: 3}
+  m_Name: ScreenFadeFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 1
+  m_SourceNamedTemporaryName: _TempTexture1
+  m_DestinationTextureSourceType: 0
+  m_DestinationNamedTemporaryName: 
+  m_TempCopyNamedTemporaryName: 
+  m_WhenToInsert: 500
+  m_TargetFadeColour: {fileID: 0}
+  m_IsEnabled: 1
+--- !u!114 &-1397492083715643645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd24c7c60313ff546ba5e93072933a44, type: 3}
+  m_Name: AlbertGhostMemoryComposite
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 0
+  m_SourceNamedTemporaryName: 
+  m_DestinationTextureSourceType: 1
+  m_DestinationNamedTemporaryName: _TempTexture0
+  m_TempCopyNamedTemporaryName: _TempTexture0
+  m_WhenToInsert: 500
+  m_IsEnabled: 1
+  m_FallbackSettings: {fileID: 11400000, guid: c1b89dc39ee21574dae98ffc6243bb81, type: 2}
+  m_TimeBeforeSettingsFailureLog: 10
+--- !u!114 &-679578785743775066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45f2fc87cae84acca393898ba15c1861, type: 3}
+  m_Name: TemporaryCameraTextureRenderFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_WhenToAdd: 0
+  m_TextureNames:
+  - _TempTexture0
+  - _TempTexture1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de640fe3d0db1804a85f9fc8f5cadab6, type: 3}
+  m_Name: ForwardRenderer
+  m_EditorClassIdentifier: 
+  debugShaders:
+    debugReplacementPS: {fileID: 4800000, guid: cf852408f2e174538bcd9b7fda1c5ae7,
+      type: 3}
+    hdrDebugViewPS: {fileID: 4800000, guid: 573620ae32aec764abd4d728906d2587, type: 3}
+    probeVolumeSamplingDebugComputeShader: {fileID: 7200000, guid: 53626a513ea68ce47b59dc1299fe3959,
+      type: 3}
+  probeVolumeResources:
+    probeVolumeDebugShader: {fileID: 0}
+    probeVolumeFragmentationDebugShader: {fileID: 0}
+    probeVolumeOffsetDebugShader: {fileID: 0}
+    probeVolumeSamplingDebugShader: {fileID: 0}
+    probeSamplingDebugMesh: {fileID: 0}
+    probeSamplingDebugTexture: {fileID: 0}
+    probeVolumeBlendStatesCS: {fileID: 0}
+  m_RendererFeatures:
+  - {fileID: 1568405421864778812}
+  m_RendererFeatureMap: 3cfc0be26b18c415
+  m_UseNativeRenderPass: 0
+  xrSystemData: {fileID: 0}
+  postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
+  m_AssetVersion: 2
+  m_OpaqueLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967287
+  m_TransparentLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_DefaultStencilState:
+    overrideStencilState: 0
+    stencilReference: 0
+    stencilCompareFunction: 8
+    passOperation: 0
+    failOperation: 0
+    zFailOperation: 0
+  m_ShadowTransparentReceive: 1
+  m_RenderingMode: 0
+  m_DepthPrimingMode: 0
+  m_CopyDepthMode: 0
+  m_DepthAttachmentFormat: 0
+  m_DepthTextureFormat: 0
+  m_AccurateGbufferNormals: 0
+  m_IntermediateTextureMode: 1
+--- !u!114 &1568405421864778812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 807409e0e8e21c84da9362ff6ee95a85, type: 3}
+  m_Name: AlbertGhostRendererFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_IsEnabled: 1
+  m_FallbackSettings: {fileID: 11400000, guid: 015e804ff52ec6445bbfce0768876c4a, type: 2}
+  m_FallbackCompositeSettings: {fileID: 11400000, guid: aeced881a1b8c2b49bc12f746f6b0801,
+    type: 2}
+  m_GhostMaterial: {fileID: 2100000, guid: 706a53a61103dba4da78846d04d519af, type: 2}
+  m_BlurMaterial: {fileID: 2100000, guid: b7fe373fb077d4d4c9844e6ee274a91e, type: 2}
+--- !u!114 &2661167591080164289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cfbbb311db9e36408a12b505ac48f16, type: 3}
+  m_Name: ScreenFadeFeature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 1
+  m_SourceNamedTemporaryName: _TempTexture1
+  m_DestinationTextureSourceType: 0
+  m_DestinationNamedTemporaryName: 
+  m_TempCopyNamedTemporaryName: 
+  m_WhenToInsert: 550
+  m_TargetFadeColour: {fileID: 0}
+  m_IsEnabled: 0
+--- !u!114 &7226601717355655967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 679d4e26cd02b4f479166336e16cf2b4, type: 3}
+  m_Name: Compose Outline Scriptable Render Feature
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 1
+  m_SourceNamedTemporaryName: _TempTexture0
+  m_DestinationTextureSourceType: 1
+  m_DestinationNamedTemporaryName: _TempTexture1
+  m_TempCopyNamedTemporaryName: 
+  m_WhenToInsert: 500
+  m_IsEnabled: 1
+  m_CompositeMaterial: {fileID: 2100000, guid: 495a07472af496441a0c4612a21198c0, type: 2}
+--- !u!114 &8915485515611512076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd24c7c60313ff546ba5e93072933a44, type: 3}
+  m_Name: GhostCompositePass
+  m_EditorClassIdentifier: 
+  m_Active: 1
+  m_SourceTextureSourceType: 0
+  m_SourceNamedTemporaryName: 
+  m_DestinationTextureSourceType: 1
+  m_DestinationNamedTemporaryName: _TempTexture0
+  m_TempCopyNamedTemporaryName: _TempTexture0
+  m_WhenToInsert: 500
+  m_IsEnabled: 1
+  m_FallbackSettings: {fileID: 0}
+  m_TimeBeforeSettingsFailureLog: 10
